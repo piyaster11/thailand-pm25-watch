@@ -147,7 +147,7 @@ function buildMap(){
  const y=new Date(Date.now()-86400000+7*3600000).toISOString().slice(0,10);
  layers.sat=L_.tileLayer(`https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_NOAA20_CorrectedReflectance_TrueColor/default/${y}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg`,{maxNativeZoom:9,maxZoom:18,opacity:.9,attribution:'NASA GIBS / Worldview'});
  layers.hot=L_.layerGroup();layers.pm=L_.layerGroup();layers.wind=L_.layerGroup();layers.cam=L_.layerGroup();layers.cl=L_.layerGroup();
- map.fitBounds([[5.6,95.5],[22.5,106.5]]);
+ if(window.innerWidth>900)map.setView([15.6,101.2],6);else map.setView([15.8,101],5);
 }
 const L_=window.L;
 function pmColor(v){return v==null?'#adb5bd':v<=15?'#4dabf7':v<=25?'#51cf66':v<=37.5?'#fcc419':v<=75?'#ff922b':'#e03131';}
