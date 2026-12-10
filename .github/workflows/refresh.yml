@@ -1,0 +1,52 @@
+name: Refresh data
+on:
+  schedule:
+    # 00:30 and 10:30 UTC = 07:30 and 17:30 Bangkok (after the night and afternoon VIIRS passes reach FIRMS)
+    - cron: '30 0 * * *'
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build data (exit 2 = empty fetch, keep old data)
+        id: build
+        run: |
+          set +e
+          python scripts/build_data.py
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" = "2" ]; then echo "::warning::FIRMS returned no usable rows; keeping existing data"; exit 0; fi
+          exit $code
+      - name: Sanity check new data is non-empty
+        if: steps.build.outputs.code == '0'
+        run: |
+          python - <<'PY'
+          import json,sys
+          s=json.load(open('data/summary.json'))
+          h=json.load(open('data/hotspots.json'))
+          if s['counts']['viirs_7d']<=0 or len(h['rows'])==0:
+              sys.exit('empty data, refusing to commit')
+          print('ok', s['counts']['viirs_24h'], s['counts']['viirs_7d'])
+          PY
+      - name: Commit
+        if: steps.build.outputs.code == '0'
+        run: |
+          git config user.name piyaster11
+          git config user.email piyaster11@users.noreply.github.com
+          git add data cache
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: refresh $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M') ICT"
+          git push

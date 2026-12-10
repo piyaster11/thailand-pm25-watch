@@ -1,0 +1,247 @@
+{
+ "updated": "2026-12-10",
+ "disclaimer_en": "This section summarises what credible published sources say about the drivers of burning. It does not accuse any person or company. Where a company is named, it is only because the cited source names it, and we quote that source and link it. Companies' own published statements are included for balance.",
+ "disclaimer_th": "ส่วนนี้สรุปสิ่งที่แหล่งข้อมูลที่เชื่อถือได้เผยแพร่ไว้เกี่ยวกับสาเหตุของการเผา ไม่ได้กล่าวหาบุคคลหรือบริษัทใด หากมีการระบุชื่อบริษัท เป็นเพราะแหล่งที่อ้างอิงระบุไว้เอง พร้อมลิงก์ต้นฉบับ และใส่คำชี้แจงของบริษัทไว้ด้วยเพื่อความเป็นธรรม",
+ "drivers": [
+  {
+   "key": "maize",
+   "title_en": "Maize for animal feed, especially across the border",
+   "title_th": "ข้าวโพดเลี้ยงสัตว์ โดยเฉพาะฝั่งเพื่อนบ้าน",
+   "points": [
+    {
+     "en": "Greenpeace Thailand's satellite analysis of 2024 found 3,762,728.63 rai of burn scars inside industrial feed-maize areas of the Mekong sub-region (upper northern Thailand, Myanmar's Shan State, northern Laos), 31.85% of all burn scars there. It counted 76,892 hotspots in maize areas, 35.06% of all hotspots; 46.31% were in forest.",
+     "th": "กรีนพีซ ประเทศไทย วิเคราะห์ภาพดาวเทียมปี 2567 พบร่องรอยเผาไหม้ในพื้นที่ปลูกข้าวโพดเลี้ยงสัตว์ในอนุภูมิภาคลุ่มน้ำโขง 3,762,728.63 ไร่ (ร้อยละ 31.85 ของร่องรอยเผาไหม้ทั้งหมด) และจุดความร้อน 76,892 จุดในพื้นที่ข้าวโพด (ร้อยละ 35.06) โดยร้อยละ 46.31 อยู่ในพื้นที่ป่า",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "en": "The same report puts 2024 maize area at 15.3 million rai: 2.9 million in upper northern Thailand, 6.6 million in Shan State and 5.8 million in northern Laos. It says almost 11.8 million rai of forest became maize land in 2015–2024, nearly all of the expansion in neighbouring countries.",
+     "th": "รายงานเดียวกันระบุพื้นที่ปลูกข้าวโพดปี 2567 รวม 15.3 ล้านไร่ (ภาคเหนือตอนบนของไทย 2.9 ล้านไร่ รัฐฉาน 6.6 ล้านไร่ ลาวตอนบน 5.8 ล้านไร่) และป่าเกือบ 11.8 ล้านไร่ถูกเปลี่ยนเป็นไร่ข้าวโพดในปี 2558–2567 ส่วนใหญ่ในประเทศเพื่อนบ้าน",
+     "src": [
+      1
+     ]
+    },
+    {
+     "en": "Greenpeace's 2023 analysis, reported by Radio Free Asia, found the share of hotspots in maize areas during the cultivation season rose from 31% in 2020 to 41% in 2023, with another 42% attributed to forest fires.",
+     "th": "การวิเคราะห์ของกรีนพีซปี 2566 (รายงานโดย RFA) พบสัดส่วนจุดความร้อนในพื้นที่ข้าวโพดช่วงฤดูเพาะปลูกเพิ่มจากร้อยละ 31 (2563) เป็นร้อยละ 41 (2566) และอีกร้อยละ 42 เป็นไฟป่า",
+     "src": [
+      18
+     ]
+    },
+    {
+     "en": "Thailand needs about 8–9 million tonnes of maize a year for feed but grows 4–5 million, so it imports. In 2024 it imported 2 million tonnes from Cambodia, Laos and Myanmar; Myanmar supplied 87%, Laos 12.61% and Cambodia 0.39% (government spokesman, reported by the Bangkok Post).",
+     "th": "ไทยต้องการข้าวโพด 8–9 ล้านตันต่อปีแต่ผลิตได้ 4–5 ล้านตัน ปี 2567 นำเข้าจากกัมพูชา ลาว เมียนมา 2 ล้านตัน โดยมาจากเมียนมาร้อยละ 87 ลาวร้อยละ 12.61 กัมพูชาร้อยละ 0.39 (โฆษกรัฐบาล อ้างโดย Bangkok Post)",
+     "src": [
+      5
+     ]
+    },
+    {
+     "en": "Policy response: the cabinet approved a ban on maize imports from field-burning areas in March 2024, and from 1 January 2026 the Department of Foreign Trade requires importers to show proof that farms did not burn crop residue; a third violation can cost an importer its licence.",
+     "th": "มาตรการรัฐ: ครม. เห็นชอบห้ามนำเข้าข้าวโพดจากพื้นที่เผาเมื่อ มี.ค. 2567 และตั้งแต่ 1 ม.ค. 2569 กรมการค้าต่างประเทศกำหนดให้ผู้นำเข้าแสดงหลักฐานว่าไม่ได้เผา หากผิดครั้งที่สามอาจถูกเพิกถอนใบอนุญาต",
+     "src": [
+      4,
+      6
+     ]
+    }
+   ],
+   "companies": [
+    {
+     "en": "Reported by Greenpeace Thailand (2024 burn-scar report, citing a 2015 USDA Foreign Agricultural Service report): \"60–70% of feed-maize cultivation in Myanmar is carried out by Myanmar CP Livestock Company (MCPLC), an affiliate of Charoen Pokphand (CP) of Thailand.\" This is a statement about market share in cultivation, not a finding that the company burned land.",
+     "th": "อ้างโดยกรีนพีซ ประเทศไทย (รายงานร่องรอยเผาไหม้ปี 2567 ซึ่งอ้างรายงาน USDA Foreign Agricultural Service ปี 2558): \"การปลูกข้าวโพดเลี้ยงสัตว์ในเมียนมาร้อยละ 60–70 ดำเนินการโดยบริษัท Myanmar CP Livestock Company (MCPLC) ซึ่งเป็นบริษัทในเครือเจริญโภคภัณฑ์\" เป็นข้อมูลส่วนแบ่งการปลูก ไม่ใช่ข้อสรุปว่าบริษัทเป็นผู้เผา",
+     "src": [
+      2
+     ]
+    },
+    {
+     "en": "Company statement: C.P. Group says its subsidiaries Charoen Pokphand Produce and Bangkok Produce run a satellite and blockchain traceability system with a pledge not to buy corn from burnt or deforested areas, piloted over 570,000 acres in southern Shan State (press release published by the Bangkok Post, 2 Dec 2024). Bangkok Produce says it suspends purchases for one year from farmers who keep burning (Kaohoon International, 17 Jan 2024). Greenpeace's March 2025 release calls industry traceability claims 'greenwashing' and asks for strict, transparent cross-border traceability.",
+     "th": "คำชี้แจงบริษัท: เครือซีพีระบุว่าบริษัทในเครือใช้ระบบตรวจสอบย้อนกลับด้วยดาวเทียมและบล็อกเชน และประกาศไม่รับซื้อข้าวโพดจากพื้นที่เผาหรือบุกรุกป่า นำร่อง 570,000 เอเคอร์ในรัฐฉานตอนใต้ (ข่าวประชาสัมพันธ์ใน Bangkok Post 2 ธ.ค. 2567) และ BKP ระงับการรับซื้อ 1 ปีจากเกษตรกรที่ยังเผา (Kaohoon 17 ม.ค. 2567) ขณะที่กรีนพีซ (มี.ค. 2568) เรียกระบบตรวจสอบย้อนกลับของอุตสาหกรรมว่าเป็นการฟอกเขียว",
+     "src": [
+      7,
+      8,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "key": "forest",
+   "title_en": "Forest fires and foraging",
+   "title_th": "ไฟป่าและการหาของป่า",
+   "points": [
+    {
+     "en": "GISTDA's official breakdown for 15 Feb 2026 (Suomi NPP VIIRS): of 931 hotspots in Thailand, 418 were in national forest reserves, 152 in conservation forests, 135 on ALRO land-reform land, 122 in farmland, 93 in communities and 11 along roads. The same day it counted 3,351 in Cambodia, 2,918 in Myanmar and 1,135 in Laos.",
+     "th": "GISTDA รายงานวันที่ 15 ก.พ. 2569 (ดาวเทียม Suomi NPP ระบบ VIIRS): จุดความร้อนในไทย 931 จุด อยู่ในป่าสงวนแห่งชาติ 418 ป่าอนุรักษ์ 152 เขต ส.ป.ก. 135 พื้นที่เกษตร 122 ชุมชน 93 ริมทางหลวง 11 ขณะที่กัมพูชา 3,351 เมียนมา 2,918 ลาว 1,135",
+     "src": [
+      9
+     ]
+    },
+    {
+     "en": "Burning in dry dipterocarp forest to make the prized hed thob (Astraeus) mushroom easier to find is a long-documented practice in the North (Maejo International Journal of Science and Technology, 2012). An often-repeated claim that it causes 18% of the pollution comes from a 2015 article and 'has not been corroborated' (Chiang Mai CityLife).",
+     "th": "การเผาป่าเต็งรังเพื่อหาเห็ดถอบเป็นพฤติกรรมที่มีการศึกษาในภาคเหนือมานาน (Maejo Int. J. Sci. Tech., 2555) แต่ตัวเลขที่ว่าก่อมลพิษร้อยละ 18 มาจากบทความปี 2558 และ 'ยังไม่มีการยืนยัน' (Chiang Mai CityLife)",
+     "src": [
+      10,
+      11
+     ]
+    },
+    {
+     "en": "Modelling of the Feb–Apr 2019 haze season found that in northern Thailand, non-crop burning (mostly forest) inside Thailand contributed 21–36% of PM2.5, while crop burning inside Thailand contributed less than 6% (Thongsame et al., GeoHealth 2025).",
+     "th": "งานวิจัยแบบจำลองช่วง ก.พ.–เม.ย. 2562 พบว่าในภาคเหนือ การเผาที่ไม่ใช่พืชไร่ (ส่วนใหญ่เป็นป่า) ในไทยมีสัดส่วน 21–36% ของ PM2.5 ส่วนการเผาพืชไร่ในไทยน้อยกว่า 6% (Thongsame et al., GeoHealth 2025)",
+     "src": [
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sugarcane",
+   "title_en": "Sugarcane pre-harvest burning (Central & Northeast, Dec–Apr)",
+   "title_th": "การเผาอ้อยก่อนเก็บเกี่ยว (ภาคกลางและอีสาน ธ.ค.–เม.ย.)",
+   "points": [
+    {
+     "en": "Burnt cane has fallen sharply: Office of the Cane and Sugar Board data cited by Prachatai show burnt cane at 14% of deliveries in 2024–25 (13 of 92 million tonnes), and of 68,114 hotspots nationwide between 6 Dec 2024 and 8 May 2025, 4,436 (about 7%) were in sugarcane plantations.",
+     "th": "สัดส่วนอ้อยไฟไหม้ลดลงมาก: ข้อมูล สอน. ที่ประชาไทอ้างถึง ระบุว่าฤดูหีบ 2567/68 อ้อยไฟไหม้ร้อยละ 14 (13 จาก 92 ล้านตัน) และจากจุดความร้อน 68,114 จุดทั่วประเทศ (6 ธ.ค. 2567–8 พ.ค. 2568) อยู่ในไร่อ้อย 4,436 จุด (ราวร้อยละ 7)",
+     "src": [
+      13
+     ]
+    },
+    {
+     "en": "For the 2025–26 season (2 Dec–3 May), only 3.8% of cane delivered to mills was burnt, below the 10% government ceiling, according to Thailand's natural-resources ministry and PCD as reported by Vietnam News Agency. Kasikorn Research Center estimates cane harvesting at about 23% of agricultural particulate emissions (cited by Prachatai).",
+     "th": "ฤดูหีบ 2568/69 (2 ธ.ค.–3 พ.ค.) มีอ้อยไฟไหม้เข้าหีบเพียงร้อยละ 3.8 ต่ำกว่าเพดานร้อยละ 10 ตามที่ ทส./คพ. แถลง (รายงานโดย Vietnam+) ศูนย์วิจัยกสิกรไทยประเมินว่าการเก็บเกี่ยวอ้อยคิดเป็นราวร้อยละ 23 ของฝุ่นจากภาคเกษตร (อ้างโดยประชาไท)",
+     "src": [
+      14,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "key": "city",
+   "title_en": "Bangkok: traffic, industry and transported smoke",
+   "title_th": "กรุงเทพฯ: การจราจร อุตสาหกรรม และควันที่ลอยมา",
+   "points": [
+    {
+     "en": "Hotspots are not the whole story for Bangkok. A Chulalongkorn University GEOS-Chem study estimated Bangkok's dry-season PM2.5 at 50.87 µg/m³, with industry 27.0%, transport 17.8% and biomass burning 14.3% (11.4 points of it transboundary).",
+     "th": "จุดความร้อนไม่ใช่ทั้งหมดของฝุ่นกรุงเทพฯ งานวิจัยจุฬาฯ (GEOS-Chem) ประเมิน PM2.5 ฤดูแล้งของกรุงเทพฯ 50.87 µg/m³ มาจากอุตสาหกรรม 27.0% การขนส่ง 17.8% การเผาชีวมวล 14.3% (ข้ามพรมแดน 11.4%)",
+     "src": [
+      15
+     ]
+    },
+    {
+     "en": "A 2026 WRF-CMAQ study found transboundary and other unclassified sources are the largest contributor in every region (up to 62.7% in the rural North), open burning is the main domestic source in the North, and industry, residential and road traffic dominate the Bangkok region.",
+     "th": "งานวิจัย WRF-CMAQ ปี 2569 พบว่าแหล่งข้ามพรมแดนและอื่น ๆ เป็นผู้มีส่วนมากที่สุดทุกภูมิภาค (สูงสุด 62.7% ในชนบทภาคเหนือ) การเผาในที่โล่งเป็นแหล่งหลักภายในประเทศของภาคเหนือ ส่วนกรุงเทพฯ และปริมณฑลมาจากอุตสาหกรรม ครัวเรือน และการจราจร",
+     "src": [
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "law",
+   "title_en": "What changes next: the Clean Air Act",
+   "title_th": "ก้าวต่อไป: พ.ร.บ.อากาศสะอาด",
+   "points": [
+    {
+     "en": "Parliament unanimously approved the Clean Air Act on 30 Nov 2026. It recognises a right to clean air, mandates better monitoring and pollution-data disclosure, fines large polluters (capped at 25 million baht) and creates a Clean Air Fund. It takes effect after royal approval, expected next year (The Guardian).",
+     "th": "รัฐสภาเห็นชอบ พ.ร.บ.อากาศสะอาดเป็นเอกฉันท์เมื่อ 30 พ.ย. 2569 รับรองสิทธิในอากาศสะอาด กำหนดการติดตามและเปิดเผยข้อมูลมลพิษ ปรับผู้ก่อมลพิษรายใหญ่ (สูงสุด 25 ล้านบาท) และตั้งกองทุนอากาศสะอาด มีผลหลังได้รับพระบรมราชานุมัติ คาดว่าปีหน้า (The Guardian)",
+     "src": [
+      17
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Greenpeace Thailand: 2024 burn scars in feed-maize areas of the Mekong sub-region (press release, 17 Mar 2025)",
+   "url": "https://www.greenpeace.org/thailand/press/54911/transboundary-haze-burn-scar-pr-2024/"
+  },
+  {
+   "n": 2,
+   "title": "Greenpeace Thailand: Land-use change, burn scars and hotspots from satellite imagery, 2024 (full report, Thai)",
+   "url": "https://www.greenpeace.org/thailand/publication/54929/transboundary-haze-burnscar-report-2024/"
+  },
+  {
+   "n": 3,
+   "title": "Greenpeace Southeast Asia / GISTDA North / Chiang Mai University: Maize, Land Use Change, and Transboundary Haze Pollution (2015–2019)",
+   "url": "https://www.greenpeace.org/southeastasia/publication/4117/maize-land-use-change-and-transboundary-haze-pollution/"
+  },
+  {
+   "n": 4,
+   "title": "Bangkok Post: Thailand to ban maize from field-burning countries (19 Mar 2024)",
+   "url": "https://www.bangkokpost.com/business/general/2761208/thailand-to-ban-maize-from-field-burning-countries"
+  },
+  {
+   "n": 5,
+   "title": "Bangkok Post: Ban planned on imported maize from burnt fields (2 Feb 2025)",
+   "url": "https://www.bangkokpost.com/business/general/2952765/ban-planned-on-imported-maize-from-burnt-fields"
+  },
+  {
+   "n": 6,
+   "title": "The Nation: Corn importers required to show proof of no-burning farming from next year (22 Sep 2025)",
+   "url": "https://www.nationthailand.com/news/policy/40055757"
+  },
+  {
+   "n": 7,
+   "title": "Bangkok Post (C.P. Group press release): C.P. Group Launches Corn Traceability System in Myanmar (2 Dec 2024)",
+   "url": "https://www.bangkokpost.com/thailand/pr/2912612/c-p-group-launches-corn-traceability-system-in-myanmar"
+  },
+  {
+   "n": 8,
+   "title": "Kaohoon International: CP Foods advances efforts to combat haze and PM2.5 in its corn supply chain (17 Jan 2024)",
+   "url": "https://www.kaohooninternational.com/sustainability/535602"
+  },
+  {
+   "n": 9,
+   "title": "The Nation: GISTDA reports hotspots nearing 1,000 in Thailand as Cambodia and Myanmar exceed the thousand mark (16 Feb 2026)",
+   "url": "https://www.nationthailand.com/news/general/40062603"
+  },
+  {
+   "n": 10,
+   "title": "Maejo Int. J. Sci. Tech. 6(3): Fire and the production of Astraeus odoratus sporocarps in deciduous dipterocarp-oak forests of northern Thailand (2012)",
+   "url": "https://doi.org/10.14456/mijst.2012.35"
+  },
+  {
+   "n": 11,
+   "title": "Chiang Mai CityLife: Ways to enjoy hed thob mushrooms without affecting the annual pollution crisis (2023)",
+   "url": "https://www.chiangmaicitylife.com/clg/our-city/there-are-ways-to-enjoy-the-hed-thob-mushrooms-without-affecting-the-annual-pollution-crisis/"
+  },
+  {
+   "n": 12,
+   "title": "Thongsame et al. (2025), Source Attribution and Health Burden of PM2.5 in Mainland Thailand, GeoHealth",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40980613/"
+  },
+  {
+   "n": 13,
+   "title": "Prachatai English: Sugarcane farmers and PM2.5 pollution: is it really their fault? (Dec 2026)",
+   "url": "https://prachataienglish.com/node/11724"
+  },
+  {
+   "n": 14,
+   "title": "Vietnam+ (VNA): Thailand reports progress in PM2.5 pollution control (7 May 2026)",
+   "url": "https://en.vietnamplus.vn/thailand-reports-progress-in-pm25-pollution-control-post342386.vnp"
+  },
+  {
+   "n": 15,
+   "title": "Wahab & Trivitayanurak (Chulalongkorn Univ.), A chemistry transport model study for source contribution of PM2.5, IOP Conf. Ser. EES 1500 (2025)",
+   "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1500/1/012033"
+  },
+  {
+   "n": 16,
+   "title": "Comprehensive source apportionment of PM2.5 over Thailand using WRF-CMAQ (ScienceDirect, 2026)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666765726000207"
+  },
+  {
+   "n": 17,
+   "title": "The Guardian: The Thai activists who fought for clean air for eight years, and won (9 Dec 2026)",
+   "url": "https://www.theguardian.com/world/2026/dec/09/clean-air-act-thailand-approved-after-8-year-battle-pollution-bangkok"
+  },
+  {
+   "n": 18,
+   "title": "Radio Free Asia: Forest encroachment for maize cultivation increased in Lower Mekong (12 Sep 2023)",
+   "url": "https://www.rfa.org/english/news/environment/maize-pollution-09122023061657.html"
+  }
+ ]
+}

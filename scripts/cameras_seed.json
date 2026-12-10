@@ -1,0 +1,23 @@
+{
+  "note": "Public cameras near fire-prone areas. None of these is pointed at a specific fire. Entries with windy_id are re-checked on every refresh using the camera's last-update time; cameras not updated in 48 h are hidden.",
+  "cameras": [
+    {"id":"windy-1623054222","name_en":"Chiang Mai city view (CMU CCDC camera on Windy)","name_th":"ภาพมุมกว้างเมืองเชียงใหม่ (กล้อง CMU CCDC บน Windy)","lat":18.8115,"lon":98.9535,"type":"Still image, refreshed every few minutes","operator":"Climate Change Data Center, Chiang Mai University, via Windy Webcams","url":"https://www.windy.com/webcams/1623054222","windy_id":1623054222},
+    {"id":"yt-chiangmai-live","name_en":"Chiang Mai LIVE 24/7: traffic, weather and air-quality cam (YouTube)","name_th":"ไลฟ์สดเชียงใหม่ 24 ชม. (YouTube)","lat":18.79,"lon":98.98,"approx":true,"type":"Live video stream (exact camera spot not published; city centre used)","operator":"'Chiang Mai Live Cam' YouTube channel (independent)","url":"https://www.youtube.com/channel/UCE8AcYD2YAKlogmdLpksnEg/live"},
+    {"id":"windy-1664961877","name_en":"Bhumibol Dam, Sam Ngao, Tak (Windy)","name_th":"เขื่อนภูมิพล อ.สามเงา จ.ตาก (Windy)","lat":17.24261,"lon":98.97214,"type":"Still image","operator":"Windy Webcams","url":"https://www.windy.com/webcams/1664961877","windy_id":1664961877},
+    {"id":"windy-1671473779","name_en":"Bangkok skyline, Sirat Expressway (Windy)","name_th":"กรุงเทพฯ ทางพิเศษศรีรัช (Windy)","lat":13.7949,"lon":100.53969,"type":"Still image","operator":"Windy Webcams","url":"https://www.windy.com/webcams/1671473779","windy_id":1671473779},
+    {"id":"windy-1681269446","name_en":"Bangkok, Sam Sen Nai (Windy)","name_th":"กรุงเทพฯ สามเสนใน (Windy)","lat":13.77221,"lon":100.55279,"type":"Still image","operator":"Windy Webcams","url":"https://www.windy.com/webcams/1681269446","windy_id":1681269446},
+    {"id":"windy-1671471694","name_en":"Bangkok, Wong Sawang (Windy)","name_th":"กรุงเทพฯ วงศ์สว่าง (Windy)","lat":13.82869,"lon":100.52777,"type":"Still image","operator":"Windy Webcams","url":"https://www.windy.com/webcams/1671471694","windy_id":1671471694}
+  ],
+  "networks": [
+    {"name_en":"ThaiWater CCTV map (Hydro-Informatics Institute, HII)","name_th":"แผนที่กล้อง CCTV คลังข้อมูลน้ำแห่งชาติ (สสน.)","url":"https://www.thaiwater.net/en/map/basic/cctv","official":true,"note":"Nationwide government river and weather cameras, many in the North and Northeast. Built for floods, but sky and haze are visible in daylight images."},
+    {"name_en":"DDPM disaster-watch CCTV (Department of Disaster Prevention and Mitigation)","name_th":"ระบบกล้องเฝ้าระวังภัยพิบัติ ปภ.","url":"https://cctv.disaster.go.th/","official":true,"note":"Official disaster-watch cameras along river basins and in communities."},
+    {"name_en":"Department of Highways traffic CCTV","name_th":"กล้อง CCTV กรมทางหลวง","url":"https://www.highwaytraffic.go.th/DOHWeb/Home.aspx","official":true,"note":"Highway cameras incl. Mae Sai, Chiang Rai, Chiang Mai, Nan, Phrae, Lampang and Tak. Checked from outside Thailand, the camera images showed 'service down'; try from a Thai connection."},
+    {"name_en":"GISTDA wildfire and hotspot dashboard","name_th":"ระบบติดตามจุดความร้อน GISTDA","url":"https://disaster.gistda.or.th/fire","official":true,"note":"Thailand's official daily hotspot counts by land use (forest reserve, conservation forest, ALRO land, farmland, community). Our automated fetch timed out from outside Thailand."},
+    {"name_en":"Air4Thai (Pollution Control Department)","name_th":"Air4Thai กรมควบคุมมลพิษ","url":"http://air4thai.pcd.go.th/webV3/","official":true,"note":"Official ground-station PM2.5. Our automated fetch got an empty reply from outside Thailand, so this page uses modelled PM2.5 unless the refresh can reach Air4Thai."},
+    {"name_en":"NASA FIRMS Fire Map","name_th":"แผนที่ไฟ NASA FIRMS","url":"https://firms.modaps.eosdis.nasa.gov/map/","official":true,"note":"The burn map Piya shared; the source of every hotspot on this page."},
+    {"name_en":"NASA Worldview true-colour satellite imagery","name_th":"ภาพดาวเทียมสีจริง NASA Worldview","url":"https://worldview.earthdata.nasa.gov/","official":true,"note":"Daily 'eye in the sky' view of smoke plumes; each cluster links straight to its own Worldview view."}
+  ],
+  "not_public": [
+    {"name_en":"DNP 'smart CCTV' fire-detection cameras, Khelang Banphot National Park, Lampang","name_th":"กล้อง CCTV อัจฉริยะตรวจจับไฟป่า อุทยานแห่งชาติเขลางค์บรรพต จ.ลำปาง","source":"Khaosod, 4 Apr 2026","url":"https://www.khaosod.co.th/monitor-news/news_10198360","note":"The Department of National Parks reported installing AI smoke-detection cameras at fire-risk spots. We found no public live feed."}
+  ]
+}
