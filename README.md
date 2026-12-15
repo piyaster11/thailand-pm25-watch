@@ -1,5 +1,7 @@
 # Thailand PM2.5 Watch · ฝุ่นมาจากไหน
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=mekong-fire-hotspots)
+
 Open investigation dashboard of where Thailand's PM2.5 smoke comes from: NASA FIRMS satellite fire hotspots
 (Thailand, Myanmar, Laos, Cambodia) by province, district, land cover and protected area, plus PM2.5, wind,
 public cameras and cited evidence on the drivers of burning.
